@@ -1,0 +1,1 @@
+print("Quotex AI Signal Bot Started")
